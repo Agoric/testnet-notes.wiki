@@ -16,3 +16,17 @@ ag-cosmos-helper --home=agorictest-11/ag-cosmos-helper-statedir --keyring-backen
 ...
 exit
 ```
+
+## Checking a balance with the CLI
+
+In case the explorer doesn't show urun.
+
+```
+ag-cosmos-helper query bank balances agoric1fa8... --node=tcp://peer0.testnet.agoric.net:26657
+balances:
+- amount: "122944939"
+  denom: urun
+pagination:
+  next_key: null
+  total: "0"
+```
