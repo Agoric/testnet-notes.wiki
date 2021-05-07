@@ -1,6 +1,6 @@
 Welcome to the testnet-notes wiki!
 
-## Status: proposed; let's see if it catches on...
+## Status: proposed; waiting for validators to take the lead
 
 These are notes for and by participants in the [Agoric Incentivized Testnet](https://validate.agoric.com/).
 
