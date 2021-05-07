@@ -6,3 +6,13 @@ In [Increase your BLD stake with your RUN rewards](https://validate.agoric.com/7
 ...
 
 See [Set Up A Wallet (Agoric Solo Machine)](https://agoric.com/documentation/getting-started/beta.html#set-up-a-wallet-agoric-solo-machine)
+
+## How to run commands within the ag-solo docker
+
+```
+docker-compose exec ag-solo bash
+...
+ag-cosmos-helper --home=agorictest-11/ag-cosmos-helper-statedir --keyring-backend=test keys list
+...
+exit
+```
