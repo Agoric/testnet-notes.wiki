@@ -1,0 +1,2 @@
+- Get a new vps
+- Follow everything in this guide https://github.com/Agoric/agoric-sdk/wiki/Validator-Guide-for-Incentivized-Testnet upto _Creating a Validator_ but dont create validator.
