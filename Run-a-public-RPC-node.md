@@ -1,2 +1,4 @@
 - Get a new vps
 - Follow everything in this guide https://github.com/Agoric/agoric-sdk/wiki/Validator-Guide-for-Incentivized-Testnet upto _Creating a Validator_ but dont create validator.
+- RPC is enabled itself but the port 26657 is not opened to public by default. You have to go to the config file(~/.ag-chain-cosmos/config/config.toml [rpc] section) and change 127.0.0.1:26657 to 0.0.0.0:26657 and restart the node.
+- If you get _wrong Block.Header.AppHash_ error, do _ag-chain-cosmos unsafe-reset-all_ and restart the node. Look at this mesage in discord for more details https://discord.com/channels/585576150827532298/819073555446759444/840267212304547880
