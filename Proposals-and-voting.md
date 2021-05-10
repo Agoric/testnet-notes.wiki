@@ -38,7 +38,7 @@ Expected result:
 
 ```
 proposal_id: "1"
-proposer: 
+proposer: agoric1hr29lkgsdzdr0jdpa0tfzjgrm0vnd339qde52l
 ```
 
 Vote for a proposal:
