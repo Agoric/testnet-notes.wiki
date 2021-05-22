@@ -4,7 +4,9 @@
 >`sudo ag-chain-cosmos stop`
 
 >`sudo systemctl disable ag-chain-cosmos`
+
 _(Be sure that your ag-chain-cosmos is not running on the old machine. If it is, you will be slashed for double-signing.)_
+
 4. Use guide for validator node setup - [Validator Guide for Incentivized Testnet](https://github.com/Agoric/agoric-sdk/wiki/Validator-Guide-for-Incentivized-Testnet)
 >When you reach step `Syncing Your Node` you have to copy and replace configuration files located in `~/.ag-chain-cosmos/config/` with those we saved in step 1
 5. Finish setup by synchronizing your node with network
